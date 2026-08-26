@@ -1,0 +1,134 @@
+.tarjeta-producto {
+  background-color: var(--color-crema);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-suave);
+}
+
+.tarjeta-producto-imagen {
+  background-color: var(--color-crema-oscuro);
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  position: relative;
+}
+
+.tarjeta-producto-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--color-mostaza);
+  color: var(--color-texto);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.tarjeta-producto-cuerpo {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.tarjeta-producto-categoria {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-salvia);
+}
+
+.tarjeta-producto-nombre {
+  font-family: var(--fuente-display);
+  font-size: 1.1rem;
+  color: var(--color-texto);
+}
+
+.tarjeta-producto-descripcion {
+  font-size: 0.86rem;
+  color: var(--color-texto-suave);
+  flex: 1;
+}
+
+.tarjeta-producto-pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.tarjeta-producto-precio {
+  font-weight: 700;
+  color: var(--color-ciruela);
+  font-size: 1.05rem;
+}
+.tarjeta-producto-imagen {
+  position: relative;
+  overflow: hidden;
+}
+
+.tarjeta-producto-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.catalogo-centinela {
+  height: 1px;
+}
+
+.tarjeta-producto-stock {
+  font-size: 0.85rem;
+  color: var(--color-salvia, #6b8e6b);
+}
+.boton-whatsapp-flotante {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 60;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--color-salvia);
+  color: var(--color-crema);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: var(--sombra-suave);
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.boton-whatsapp-flotante:hover {
+  transform: scale(1.06);
+}
+
+.hilo-divisor {
+  display: block;
+  width: 100%;
+  height: 40px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tarjeta-producto,
+  .servicio-tarjeta,
+  .boton-whatsapp-flotante {
+    will-change: transform;
+  }
+}

@@ -1,0 +1,133 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: rgba(251, 246, 240, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.navbar-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.navbar-logo {
+  font-family: var(--fuente-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-ciruela);
+}
+
+.navbar-enlaces {
+  display: none;
+  gap: 32px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.navbar-enlaces a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.navbar-enlaces a:hover {
+  color: var(--color-tulipan);
+}
+
+.navbar-boton-menu {
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--color-ciruela);
+  display: flex;
+}
+
+.navbar-menu-movil {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px 24px 28px;
+  border-top: 1px solid var(--color-borde);
+  font-weight: 600;
+}
+
+@media (min-width: 860px) {
+  .navbar-enlaces {
+    display: flex;
+  }
+  .navbar-boton-menu {
+    display: none;
+  }
+}
+
+.footer {
+  background-color: var(--color-ciruela);
+  color: var(--color-crema);
+  padding: 56px 0 28px;
+}
+
+.footer-columnas {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1fr;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(251, 246, 240, 0.2);
+}
+
+@media (min-width: 720px) {
+  .footer-columnas {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+.footer-marca {
+  font-family: var(--fuente-display);
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.footer-descripcion {
+  color: rgba(251, 246, 240, 0.75);
+  font-size: 0.95rem;
+  max-width: 320px;
+}
+
+.footer-titulo-columna {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-mostaza);
+  margin-bottom: 14px;
+}
+
+.footer-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: rgba(251, 246, 240, 0.85);
+}
+
+.footer-final {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 0.82rem;
+  color: rgba(251, 246, 240, 0.6);
+}
+
+@media (min-width: 720px) {
+  .footer-final {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
